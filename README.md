@@ -331,6 +331,8 @@ Distributed under the MIT License. See [LICENSE](LICENSE) for more information.
 
 Cold Bore R&D. Questions, bugs and ideas: [GitHub issues](https://github.com/ColdBore-RD/signal-atlas/issues).
 
+- Website: [coldborerd.com](https://coldborerd.com/)
+- Write-up: [Signal Atlas: watch your Wi-Fi move through your house](https://coldborerd.com/log/signal-atlas-launch/)
 - Instagram: [@coldbore_rd](https://www.instagram.com/coldbore_rd/)
 
 Project link: [https://github.com/ColdBore-RD/signal-atlas](https://github.com/ColdBore-RD/signal-atlas)
